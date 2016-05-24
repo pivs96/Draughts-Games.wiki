@@ -1,5 +1,5 @@
-Welcome to the Draughts-Games wiki!
-![](http://thebestmotherfuckingwebsite.com/)
+Welcome to the Draughts-Games 
+[This](http://thebestmotherfuckingwebsite.com/)
 This site is the best site, that I saw.
 
 This is still a motherfucking website.
